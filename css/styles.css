@@ -226,3 +226,23 @@ textarea.form-control { min-height: 110px; resize: vertical; }
   .legal-heading-band { padding-block: 20px; }
   .legal-outer { padding: 18px 12px 8px; background: linear-gradient( 90deg, var(--baro-olive) 0 12px, #fff 12px calc(100% - 12px), var(--baro-olive) calc(100% - 12px) ); }
 }
+/* Added this part because the mobile view of our website looks funky idk */
+@media (max-width: 640px) {
+  .product-layout,
+  .product-gallery { grid-template-columns: minmax(0, 1fr); }
+
+  .product-image-thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+  }
+
+  .product-image-main,
+  .product-image-thumb { min-height: 0; }
+
+  .product-image-main img,
+  .product-image-thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
